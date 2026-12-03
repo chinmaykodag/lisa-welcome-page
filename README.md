@@ -2,6 +2,8 @@
 
 A ready-to-host static build of the LISA Welcome Page. No build step needed.
 
+This repository is only a welcome page for the original [LISA repository](https://github.com/rahulsi386/LISA). For the LISA project, source code, and documentation, visit the original repository.
+
 ## Contents
 - `index.html` — the page
 - `assets/` — scripts, styles, fonts, logo and the demo video (lisa-demo-*.mp4, ~13 MB)
